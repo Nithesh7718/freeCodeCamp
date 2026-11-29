@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111311">
+    <meta name="description" content="A hands-on collection of 14 HTML and CSS learning exercises from the freeCodeCamp Responsive Web Design curriculum.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Frontend Development Lab — freeCodeCamp projects">
+    <meta property="og:description" content="Learning by Building — My freeCodeCamp Responsive Web Design Journey.">
+    <meta property="og:url" content="https://nithesh7718.github.io/freeCodeCamp/">
+    <meta property="og:image" content="https://nithesh7718.github.io/freeCodeCamp/assets/images/social-preview.png">
+    <meta property="og:image:alt" content="Frontend Development Lab project gallery">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Frontend Development Lab — freeCodeCamp projects</title>
+    <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./assets/css/gallery.css">
+    <script src="./assets/js/projects.js" defer></script>
+    <script src="./assets/js/gallery.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#projects">Skip to projects</a>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Frontend Development Lab home">
+        <span class="wordmark-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>Frontend <span class="wordmark-light">Development Lab</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+        <span class="theme-icon" aria-hidden="true">☼</span>
+        <span class="theme-label">Light mode</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> A learning journal in code</p>
+          <h1 id="hero-title">Frontend<br><span>Development Lab</span></h1>
+          <p class="hero-subtitle">Learning by Building — My freeCodeCamp Responsive Web Design Journey.</p>
+          <p class="hero-description">A growing collection of small, hands-on exercises exploring the building blocks of the web. Each project is a snapshot of something learned by making it.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="https://github.com/Nithesh7718/freeCodeCamp" target="_blank" rel="noreferrer">GitHub repository <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="technology-list" aria-label="Technologies">
+            <span>HTML5</span><span>CSS3</span><span>Responsive Web Design</span>
+          </div>
+        </div>
+        <div class="hero-aside" aria-label="Project collection overview">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-coordinate" aria-hidden="true">01 / 14</div>
+          <div class="hero-stat">
+            <span class="stat-number" id="project-count">14</span>
+            <span class="stat-label">small builds<br>one learning journey</span>
+          </div>
+          <div class="hero-aside-note"><span class="note-line"></span> From semantic HTML to expressive CSS</div>
+        </div>
+        <a class="scroll-cue" href="#projects"><span aria-hidden="true">↓</span> Scroll to explore</a>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The workbench <span class="section-index">/ 01</span></p>
+            <h2 id="projects-title">Projects, in progress.</h2>
+          </div>
+          <p class="section-intro">Fourteen curriculum exercises. Real source, real pages, and the details learned along the way.</p>
+        </div>
+        <div class="project-controls">
+          <label class="search-wrap" for="project-search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="project-search" type="search" placeholder="Find a project..." autocomplete="off">
+            <span class="search-hint" aria-hidden="true">/</span>
+          </label>
+          <p class="results-count" id="results-count" aria-live="polite"></p>
+        </div>
+        <div class="filter-list" id="filter-list" role="group" aria-label="Filter projects by topic"></div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-mark" aria-hidden="true">∅</span>
+          <h3>No projects found</h3>
+          <p>Try a different search or clear the selected topic.</p>
+          <button class="button button-secondary" id="clear-filters" type="button">Clear filters</button>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-marker" aria-hidden="true">02</div>
+        <div>
+          <p class="eyebrow">The context</p>
+          <h2 id="about-title">Built to learn,<br>not to pretend.</h2>
+        </div>
+        <div class="about-copy">
+          <p>These are learning exercises completed during the <a href="https://www.freecodecamp.org/learn/2022/responsive-web-design/" target="_blank" rel="noreferrer">freeCodeCamp Responsive Web Design curriculum</a>. They are practice in semantic markup, layout, visual design, and the craft of writing CSS.</p>
+          <p>Each project links back to its original files. The collection will grow as the learning does.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#top">
+        <span class="wordmark-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>Frontend <span class="wordmark-light">Development Lab</span></span>
+      </a>
+      <p>Practice, one page at a time.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Nithesh7718/freeCodeCamp" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.freecodecamp.org/" target="_blank" rel="noreferrer">freeCodeCamp <span aria-hidden="true">↗</span></a>
+      </div>
+    </footer>
+
+    <dialog class="preview-dialog" id="preview-dialog" aria-labelledby="preview-title">
+      <div class="preview-shell">
+        <header class="preview-header">
+          <div class="preview-heading">
+            <span class="preview-kicker">Live project preview</span>
+            <h2 id="preview-title">Project preview</h2>
+          </div>
+          <button class="icon-button close-preview" id="close-preview" type="button" aria-label="Close preview">×</button>
+        </header>
+        <div class="preview-toolbar">
+          <div class="device-controls" role="group" aria-label="Preview viewport">
+            <button type="button" data-device="desktop" aria-pressed="true">Desktop</button>
+            <button type="button" data-device="tablet" aria-pressed="false">Tablet</button>
+            <button type="button" data-device="mobile" aria-pressed="false">Mobile</button>
+          </div>
+          <div class="preview-actions">
+            <button class="icon-button" id="reload-preview" type="button" aria-label="Reload preview" title="Reload preview">↻</button>
+            <button class="icon-button" id="fullscreen-preview" type="button" aria-label="Enter fullscreen" title="Enter fullscreen">⛶</button>
+            <a class="icon-button" id="open-preview" href="#" target="_blank" rel="noreferrer" aria-label="Open preview in a new tab" title="Open in new tab">↗</a>
+          </div>
+        </div>
+        <div class="preview-stage" id="preview-stage">
+          <div class="preview-loader" id="preview-loader" role="status"><span class="loader-spinner" aria-hidden="true"></span>Loading project…</div>
+          <div class="preview-viewport" id="preview-viewport">
+            <iframe id="preview-frame" title="Project preview" loading="eager"></iframe>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
